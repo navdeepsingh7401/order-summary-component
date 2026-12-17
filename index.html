@@ -1,33 +1,45 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
 
-  <link rel="stylesheet" href="style.css">
-  
-  <title>Frontend Mentor | Order summary card</title>
+    <title>Frontend Mentor | Order summary card</title>
+  </head>
+  <body>
+    <main class="card">
+      <img class="card__hero" src="./images/illustration-hero.svg" alt="" />
 
+      <section class="card__content" aria-labelledby="order-title">
+        <h1 id="order-title">Order Summary</h1>
 
-</head>
-<body>
+        <p class="card__description">
+          You can now listen to millions of songs, audiobooks, and podcasts on
+          any device anywhere you like!
+        </p>
 
-  Order Summary
+        <div class="plan">
+          <img class="plan__icon" src="./images/icon-music.svg" alt="" aria-hidden="true"/>
 
-  You can now listen to millions of songs, audiobooks, and podcasts on any 
-  device anywhere you like!
+          <div class="plan__details">
+            <strong>Annual Plan</strong>
+            <span>$59.99/year</span>
+          </div>
 
-  Annual Plan
-  $59.99/year
+          <button class="plan__change" type="button">Change</button>
+        </div>
 
-  Change
-
-  Proceed to Payment
-  Cancel Order
-  
-  <footer class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
-    Coded by <a href="#">Navdeep Singh</a>.
-  </footer>
-</body>
+        <button class="payment-button" type="button">Proceed to Payment</button>
+        <button class="cancel-button" type="button">Cancel Order</button>
+      </section>
+    </main>
+  </body>
 </html>
